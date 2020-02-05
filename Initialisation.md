@@ -1,0 +1,7 @@
+# Avertissement
+En déployant ce projet dans AWS, vous allez fort probablement devoir défrayer des coûts.  Tout en essayant de limiter les coûts au minimum, il se pourrait que certaines fonctionnalités utilisent des services plus coûteux.  Je tenterai de noter quand un service fera augmenter la facture sensiblement, mais le but n'est pas d'avoir une évaluation précise des coûts qui seront facturés.
+
+# Prérequis
+Pour déployer ce projet, vous devez tout d'abord installer quelques outils:
+1. Avoir un compte AWS et avoir configuré les clés d'accès sur votre poste.  Par défaut, les scripts CDK utilisent ce moyen pour communiquer avec AWS.  Voir: https://docs.aws.amazon.com/fr_fr/cli/latest/userguide/cli-configure-files.html
+1. Installer le CDK localement.  Voir https://docs.aws.amazon.com/cdk/latest/guide/getting_started.html
