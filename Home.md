@@ -11,3 +11,5 @@ Voici un projet qui se veut être un journal sur le développement d'une applica
 
 ## Le projet
 Le but n'étant pas ici de réinventer la roue, nous mettrons en place une application web d'évaluation de restaurants.
+
+[Histoires](Histoires-de-haut-niveau)
