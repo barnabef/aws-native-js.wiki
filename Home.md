@@ -6,7 +6,7 @@ Voici un projet qui se veut être un journal sur le développement d'une applica
 1. Utiliser le pattern infrastructure comme code
 1. Utiliser CDK (Typescript)
 1. Offrir une documentation en français
-1. Documenter chaque étape sous forme de journal
+1. Documenter chaque étape sous forme de [journal](Journal)
 1. Fournir tout le code (application et infrastructure)
 
 ## Le projet
