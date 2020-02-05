@@ -13,3 +13,18 @@ Voici un projet qui se veut être un journal sur le développement d'une applica
 Le but n'étant pas ici de réinventer la roue, nous mettrons en place une application web d'évaluation de restaurants.
 
 [Histoires](Histoires-de-haut-niveau)
+
+## Pile technologique
+* CDK
+* GitHub
+* Code Pipeline
+* Cognito
+* Amplify
+* AppSync
+* AWS lambda
+* React
+* Typescript
+* DynamoDB
+* S3
+* Amazon Rekognition
+* Amazon Comprehend
