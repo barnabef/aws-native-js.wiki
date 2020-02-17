@@ -1,0 +1,1 @@
+Pour créer une clé d'accès, vous devez aller dans les options de votre compte GitHub (pas ceux du dépôt, ceux de votre compte personnel) et aller dans les options de développeur.  Il y aura une option pour les jetons d'accès personnels (Personal Access Tokens):  
